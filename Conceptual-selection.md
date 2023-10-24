@@ -1,0 +1,1 @@
+# [Task 1;Weights To The Objectives](https://github.com/B-DIV-2023-2024-ODD/B9/wiki/Conceptual-selection#task-1weights-to-the-objectives)
